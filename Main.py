@@ -1,24 +1,26 @@
 import sys
 import pygame
+#from establece el archivo que esta importando
 
+from configuraciones import Configuraciones
 def run_game():
     pygame.init()
-    #Establece las dimensiones de la pantalla 
-    pantalla = pygame.display.set_mode((800, 600))
-    #Nombre parte superior
+    las_configuraciones = Configuraciones()
+    #set_mode establece las dimensiones
+    pantalla = pygame.display.set_mode((las_configuraciones.screen_width,las_configuraciones.screen_height))
+    #set_caption establece la barra de título
     pygame.display.set_caption("Pablo aventuras")
 
-    #color de fondo
-    bg_color = (255,255,255 )
+    #bucle inicial del juego
     while True:
 
          for event in pygame.event.get():
               if event.type == pygame.QUIT:
                    sys.exit()
+        # .fill establece el color de fondo de una apntalla
+         pantalla.fill(las_configuraciones.bg_color)
 
-         pantalla.fill(bg_color)
-
-
+        # permite que se realizen los cambios
          pygame.display.flip()
 
 run_game()
