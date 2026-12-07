@@ -1,6 +1,7 @@
 import sys
 import pygame
 #from establece el archivo que esta importando
+from Funciones_Juego import verificar_eventos
 from nave import Nave
 from configuraciones import Configuraciones
 def run_game():
@@ -25,9 +26,7 @@ def run_game():
     #bucle inicial del juego
     while True:
 
-         for event in pygame.event.get():
-              if event.type == pygame.QUIT:
-                   sys.exit()
+         verificar_eventos
         
 
         # permite que se realizen los cambios
