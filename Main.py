@@ -1,7 +1,7 @@
-import sys
+
 import pygame
 #from establece el archivo que esta importando
-from Funciones_Juego import verificar_eventos
+import Funciones_Juego as Fc
 from nave import Nave
 from configuraciones import Configuraciones
 def run_game():
@@ -15,21 +15,18 @@ def run_game():
     #set_caption establece la barra de título
     pygame.display.set_caption("Pablo aventuras")
 
-    # .fill establece el color de fondo de una apntalla
-    pantalla.fill(las_configuraciones.bg_color)
-
     navecita = Nave(pantalla)
-    navecita.blitme()
+    
 
     
 
     #bucle inicial del juego
     while True:
 
-         verificar_eventos
+         Fc.verificar_eventos()
+         Fc.actualizar_pantalla(las_configuraciones,pantalla,navecita)
         
 
-        # permite que se realizen los cambios
-         pygame.display.flip()
+  
 
 run_game()
