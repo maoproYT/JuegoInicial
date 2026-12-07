@@ -23,7 +23,7 @@ def run_game():
     #bucle inicial del juego
     while True:
 
-         Fc.verificar_eventos()
+         Fc.verificar_eventos(navecita)
          Fc.actualizar_pantalla(las_configuraciones,pantalla,navecita)
         
 

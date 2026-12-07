@@ -1,11 +1,15 @@
 import sys
 import pygame   
 
-def verificar_eventos():
-    #responder al uso del mouse
+def verificar_eventos(nave):
+    #responder al uso del teclado
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
             sys.exit()
+        elif event.type == pygame.KEYDOWN: 
+            if event.key == pygame.K_RIGHT:
+                 nave.rect.centerx +=1
+             
 
 def actualizar_pantalla(las_configuraciones,pantalla,nave):
         # .fill establece el color de fondo de una apntalla
