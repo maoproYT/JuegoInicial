@@ -9,21 +9,21 @@ def verificar_eventos(nave):
         elif event.type == pygame.KEYDOWN: 
             if event.key == pygame.K_RIGHT:
                  nave.moving_right = True
-            elif event.key == pygame.K_LEFT:
+            if event.key == pygame.K_LEFT:
                  nave.moving_left = True
-            elif event.key == pygame.K_UP:
+            if event.key == pygame.K_UP:
                  nave.moving_up = True
-            elif event.key == pygame.K_DOWN:
+            if event.key == pygame.K_DOWN:
                  nave.moving_down = True
                  
         elif event.type == pygame.KEYUP:
              if event.key == pygame.K_RIGHT:
                   nave.moving_right = False
-             elif event.key == pygame.K_LEFT:   
+             if event.key == pygame.K_LEFT:   
                   nave.moving_left = False
-             elif event.key == pygame.K_UP:
+             if event.key == pygame.K_UP:
                  nave.moving_up = False
-             elif event.key == pygame.K_DOWN:
+             if event.key == pygame.K_DOWN:
                  nave.moving_down = False
              
 
