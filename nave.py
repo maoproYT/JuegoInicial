@@ -19,6 +19,13 @@ class Nave():
         self.rect.centerx = self.pantalla_rect.centerx
         self.rect.bottom = self.pantalla_rect.bottom
 
+        #funcionamiento del movimiento
+        self.moving_right = False
+
+    def update(self):
+        if self.moving_right:
+            self.rect.centerx +=1
+        
     def blitme(self):
         #mostrar la nave en la ubicación
         self.pantalla.blit(self.imagen,self.rect)

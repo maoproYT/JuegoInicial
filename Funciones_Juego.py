@@ -8,7 +8,11 @@ def verificar_eventos(nave):
             sys.exit()
         elif event.type == pygame.KEYDOWN: 
             if event.key == pygame.K_RIGHT:
-                 nave.rect.centerx +=1
+                 nave.moving_right = True
+                 
+        elif event.type == pygame.KEYUP:
+             if event.key == pygame.K_RIGHT:
+                  nave.moving_right = False
              
 
 def actualizar_pantalla(las_configuraciones,pantalla,nave):

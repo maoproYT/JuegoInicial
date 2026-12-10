@@ -24,6 +24,7 @@ def run_game():
     while True:
 
          Fc.verificar_eventos(navecita)
+         navecita.update()
          Fc.actualizar_pantalla(las_configuraciones,pantalla,navecita)
         
 
