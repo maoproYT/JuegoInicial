@@ -21,10 +21,13 @@ class Nave():
 
         #funcionamiento del movimiento
         self.moving_right = False
+        self.moving_left = False
 
     def update(self):
         if self.moving_right:
             self.rect.centerx +=1
+        elif self.moving_left:
+            self.rect.centerx -=1
         
     def blitme(self):
         #mostrar la nave en la ubicación
