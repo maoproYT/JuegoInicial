@@ -29,7 +29,7 @@ def verificar_eventos(nave):
 
 def actualizar_pantalla(las_configuraciones,pantalla,nave):
         # .fill establece el color de fondo de una apntalla
-        pantalla.fill(las_configuraciones.bg_color)
+        pantalla.blit(las_configuraciones.bg, (0,0))
 
         nave.blitme()
 

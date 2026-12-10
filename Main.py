@@ -7,6 +7,7 @@ from configuraciones import Configuraciones
 def run_game():
     pygame.init()
     las_configuraciones = Configuraciones()
+
     #set_mode establece las dimensiones
     pantalla = pygame.display.set_mode((
          las_configuraciones.screen_width,
@@ -14,7 +15,7 @@ def run_game():
     
     #set_caption establece la barra de título
     pygame.display.set_caption("Pablo aventuras")
-
+    
     navecita = Nave(pantalla)
     
 

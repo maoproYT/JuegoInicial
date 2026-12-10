@@ -6,8 +6,8 @@ import pygame
 class Nave():
     def __init__(self,pantalla):
         self.pantalla = pantalla
-        self.height = 80
-        self.width = 60
+        self.height = 100
+        self.width = 80
     #cargar imagen rect(rectangle) 
         self.imagen = pygame.image.load("Imagenes/Nave_Alien.png")
         self.imagen = pygame.transform.scale(self.imagen,
